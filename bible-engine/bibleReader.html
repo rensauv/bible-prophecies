@@ -65,9 +65,9 @@ nav{grid-template-columns:repeat(7,minmax(0,1fr));max-width:370px;gap:.25rem}
 .saved-row .trash{display:grid;place-items:center;padding:0;min-height:44px}
 .saved-row .trash svg{width:24px;height:24px}
 .history-divider{font:600 .9rem system-ui;color:var(--accent);border-bottom:1px solid var(--line);padding:.4rem 0;margin:1rem 0 .5rem}
-header{flex:none;transition:margin-top 220ms ease;will-change:margin-top}
-header.reading-hidden{margin-top:calc(-1 * var(--header-height,0px));pointer-events:none}
-main{flex:1}
+header{position:absolute;top:0;left:0;right:0;z-index:2;background:var(--paper);transition:transform 220ms ease;will-change:transform}
+header.reading-hidden{transform:translateY(-100%);pointer-events:none}
+main{flex:1;padding-top:calc(var(--header-height,0px) + 1rem)}
 @media(prefers-reduced-motion:reduce){header{transition:none}}
 .verse[dir=rtl]{text-align:right}
 .verse[dir=rtl] .bookmark{float:left;margin:0 .5rem .3rem 0}
@@ -168,9 +168,9 @@ function trackReadingDirection() {
   else if(readingDistance<=-12) showReadingHeader(true);
 }
 new ResizeObserver(()=>{
-  readingHeader.style.setProperty("--header-height",readingHeader.offsetHeight+"px");
+  document.documentElement.style.setProperty("--header-height",readingHeader.offsetHeight+"px");
 }).observe(readingHeader);
-readingHeader.style.setProperty("--header-height",readingHeader.offsetHeight+"px");
+document.documentElement.style.setProperty("--header-height",readingHeader.offsetHeight+"px");
 
 function valid(position) {
   return Array.isArray(position) && position.length === 3 &&
@@ -277,13 +277,17 @@ function read(position, focus = false) {
   content.append(pager,tail);
   goToVerse(position,focus);
 }
+function readingTop() {
+  return Math.max(viewport.getBoundingClientRect().top, readingHeader.getBoundingClientRect().bottom);
+}
 function goToVerse(position,focus) {
   const index = position[2];
   mark(index);
   save(position);
   const row = rows[index];
+  document.documentElement.style.setProperty("--header-height",readingHeader.offsetHeight+"px");
   if (focus) row.firstElementChild.focus({preventScroll:true});
-  viewport.scrollTop += row.getBoundingClientRect().top - viewport.getBoundingClientRect().top - 8;
+  viewport.scrollTop += row.getBoundingClientRect().top - readingTop() - 8;
   lastReadingScroll=viewport.scrollTop;
   readingDistance=0;
 }
@@ -293,7 +297,7 @@ viewport.addEventListener("scroll", () => {
     scrollFrame = 0;
     if (view !== "reading") return;
     trackReadingDirection();
-    const top = viewport.getBoundingClientRect().top + 9;
+    const top = readingTop() + 9;
     const index = rows.findIndex(row => row.getBoundingClientRect().bottom > top);
     if (index < 0 || index === state.position[2]) return;
     const [book,chapter] = state.position;

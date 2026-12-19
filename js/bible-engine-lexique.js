@@ -189,7 +189,7 @@ function processBibleTags() {
                 `&chapter=${chapterStr}` +
                 `&verse=${verse}&end=${verseEndStr || ""}&edition=${encodeURIComponent(currentBiblePath)}`;
 
-            window.open(url, "_blank");
+            window.location.assign(url);
         });
 
         container.appendChild(refBtn);

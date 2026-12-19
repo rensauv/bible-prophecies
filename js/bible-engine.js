@@ -165,7 +165,7 @@ function processBibleTags() {
         "bible-engine/bibleReader.html" +
         `?book=${encodeURIComponent(bookId)}&chapter=${chapStr}&verse=${verse}&end=${vEndStr || ""}&edition=${encodeURIComponent(currentBiblePath)}`;
 
-      window.open(url, "_blank");
+      window.location.assign(url);
     };
 
     container.appendChild(btn);
