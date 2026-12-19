@@ -1,6 +1,8 @@
 let bibleData = [];
 let currentLang = localStorage.getItem("siteLang") || navigator.language.slice(0, 2) || "fr"; // Détecter la langue ou utiliser la langue par défaut (fr)
 
+if (!["fr", "en", "es"].includes(currentLang)) currentLang = "fr";
+
 // ================= CHARGEMENT DE L'INDEX DES BIBLES =================
 fetch("bible-engine/bible_index.txt")
     .then(res => res.text())
@@ -12,7 +14,7 @@ fetch("bible-engine/bible_index.txt")
         if (bibleIndex === -1) bibleIndex = 0; // fallback si pas trouvé (utiliser la première Bible)
 
         // Sélectionner le bon fichier de la Bible
-        const currentBibleFile = "bible-engine/" + bibleList[bibleIndex].file; // Ajouter "bible-engine/"
+        const currentBibleFile = "bible-engine/" + bibleList[bibleIndex].file.replace(/\\/g, "/"); // Ajouter "bible-engine/"
         const currentLexiqueFile = `lexique/${currentLang}.html`; // Fichier lexique dynamique en fonction de la langue
 
         // Charger la Bible et le lexique

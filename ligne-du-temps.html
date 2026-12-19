@@ -17,10 +17,12 @@
 <!-- Navigation fixe -->
 <nav class="top-nav">
 	<div class="nav-left">
-	<span class="site-title" data-i18n="nav.siteTitle">Prophéties bibliques</span>
+	<a class="site-title" href="Index.html" data-i18n="nav.siteTitle">Prophéties bibliques</a>
 	</div>
 
-<div class="nav-center">
+<button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-navigation">☰</button>
+<div class="nav-center" id="site-navigation">
+    <a href="bible.html" data-i18n="nav.bible">Bible</a>
     <a href="livre.html" data-i18n="nav.livres">Livres</a>
     <a href="video.html" data-i18n="nav.videos">Vidéos</a>
     <a href="lexique.html" data-i18n="nav.lexique">Lexique</a>
@@ -46,13 +48,13 @@
 
         <button
             class="active"
-            onclick="showTimeline('passe')"
+            onclick="showTimeline('passe', this)"
             data-i18n="timeline.btnPast">
             Voir le tableau du passé
         </button>
 
         <button
-            onclick="showTimeline('present')"
+            onclick="showTimeline('present', this)"
             data-i18n="timeline.btnPresent">
             Voir le tableau présent & futur
         </button>
@@ -67,6 +69,7 @@
         </h2>
 
         <iframe
+            title="Tableau du passé"
             src="TableauPasse.html"
             class="timeline-frame"
             loading="lazy">
@@ -82,6 +85,7 @@
         </h2>
 
         <iframe
+            title="Tableau présent et futur"
             src="TableauPresentFutur.html"
             class="timeline-frame"
             loading="lazy">
@@ -97,7 +101,7 @@
 <script src="js/bible-engine.js"></script>
 
 <script>
-function showTimeline(id) {
+function showTimeline(id, button) {
 
     document.querySelectorAll('.timeline-embed').forEach(el => {
         el.classList.remove('active');
@@ -109,7 +113,7 @@ function showTimeline(id) {
 
     document.getElementById(id).classList.add('active');
 
-    event.target.classList.add('active');
+    button.classList.add('active');
 }
 </script>
 

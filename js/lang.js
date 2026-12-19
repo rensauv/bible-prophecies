@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // 1️⃣ Langues disponibles
     // =========================
     const languages = {
-        af:"Afrikaans", ar:"Arabic", bg:"Bulgarian", ch:"Chinese", cs:"Czech",
+        af:"Afrikaans", ar:"Arabic", bg:"Bulgarian", ch:"Chamorro", cs:"Czech",
         da:"Danish", de:"German", en:"English", es:"Español", eu:"Basque",
         fi:"Finnish", fr:"Français", gd:"Scottish Gaelic", he:"Hebrew",
         hr:"Croatian", ht:"Haitian Creole", hu:"Hungarian", it:"Italian",
@@ -30,7 +30,8 @@ document.addEventListener("DOMContentLoaded", () => {
     // =========================
     // 4️⃣ Page actuelle
     // =========================
-    const page = location.pathname.split("/").pop().replace(".html","");
+    const pageName = location.pathname.split("/").pop().replace(/\.html$/i,"");
+    const page = !pageName || pageName.toLowerCase()==="index" ? "index" : pageName;
 
     // =========================
     // 5️⃣ Configuration du menu langue si bouton existe
@@ -69,6 +70,24 @@ document.addEventListener("DOMContentLoaded", () => {
     // =========================
     // 6️⃣ Charger traductions
     // =========================
+    const navToggle = document.querySelector(".nav-toggle");
+    const navigation = document.getElementById("site-navigation");
+    if (navToggle && navigation) {
+        const close = () => {
+            navigation.classList.remove("is-open");
+            navToggle.setAttribute("aria-expanded", "false");
+        };
+        navToggle.addEventListener("click", () => {
+            const open = navigation.classList.toggle("is-open");
+            navToggle.setAttribute("aria-expanded", String(open));
+        });
+        document.addEventListener("click", event => {
+            if (!navigation.contains(event.target) && !navToggle.contains(event.target)) close();
+        });
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape") close();
+        });
+    }
     loadTranslations(page,currentLang);
 });
 
@@ -78,37 +97,23 @@ document.addEventListener("DOMContentLoaded", () => {
 // ==================================
 async function loadTranslations(page, lang) {
 
-    // Page spécifique
-    const pageURL = `/lang/${page}/${lang}.json`;
-    let pageData = {};
-
-    try {
-        const res = await fetch(pageURL);
-        if(res.ok) pageData = await res.json();
-    } catch(e){
-        console.warn("Erreur page :", e);
+    async function loadJson(path) {
+        try {
+            const response = await fetch(path);
+            return response.ok ? await response.json() : null;
+        } catch {
+            return null;
+        }
     }
 
+    const pageData = page === "bible" ? {} :
+        await loadJson(`lang/${page}/${lang}.json`) ||
+        await loadJson(`lang/${page}/fr.json`) || {};
+    const navData = await loadJson(`lang/nav/${lang}.json`) ||
+        await loadJson("lang/nav/fr.json") || {};
+    const bibleLabels = {af:"Bybel",ar:"الكتاب المقدس",bg:"Библия",ch:"Biblia",cs:"Bible",da:"Bibel",de:"Bibel",en:"Bible",es:"Biblia",eu:"Biblia",fi:"Raamattu",fr:"Bible",gd:"Bìoball",he:"תנ״ך",hr:"Biblija",ht:"Bib la",hu:"Biblia",it:"Bibbia",ko:"성경",la:"Biblia",lv:"Bībele",mi:"Paipera",no:"Bibel",pl:"Biblia",pt:"Bíblia",ro:"Biblia",ru:"Библия",sq:"Bibla",sv:"Bibel",sw:"Biblia",th:"พระคัมภีร์",tl:"Bibliya",tr:"Kutsal Kitap",vi:"Kinh Thánh",zh:"圣经"};
+    const translations = {...pageData, nav: {...navData,bible:bibleLabels[lang] || "Bible"}};
 
-    // Nav global
-    let navData = {};
-
-    try {
-        const resNav = await fetch(`/lang/nav/${lang}.json`);
-        if(resNav.ok) navData = await resNav.json();
-    } catch(e){
-        console.warn("Erreur nav :", e);
-    }
-
-
-    // Fusion
-    const translations = {
-        ...pageData,
-        nav: navData
-    };
-
-
-    // ✅ AJOUT SANS RIEN CASSER
     window.currentLang = lang;
 
     if(!window.langData){

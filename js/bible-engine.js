@@ -21,7 +21,7 @@ fetch("bible-engine/bible_index.txt")
     let index = bibleList.findIndex(b => b.lang === currentLang);
     if (index === -1) index = 0;
 
-    const file = "bible-engine/" + bibleList[index].file;
+    const file = "bible-engine/" + bibleList[index].file.replace(/\\/g, "/");
     loadBible(file);
   })
   .catch(err => console.error("Bible index error:", err));

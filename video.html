@@ -16,10 +16,12 @@
 <!-- Navigation fixe -->
 <nav class="top-nav">
 	<div class="nav-left">
-	<span class="site-title" data-i18n="nav.siteTitle">Prophéties bibliques</span>
+	<a class="site-title" href="Index.html" data-i18n="nav.siteTitle">Prophéties bibliques</a>
 	</div>
 
-<div class="nav-center">
+<button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-navigation">☰</button>
+<div class="nav-center" id="site-navigation">
+    <a href="bible.html" data-i18n="nav.bible">Bible</a>
     <a href="livre.html" data-i18n="nav.livres">Livres</a>
     <a href="video.html" data-i18n="nav.videos">Vidéos</a>
     <a href="lexique.html" data-i18n="nav.lexique">Lexique</a>
@@ -91,7 +93,7 @@
 
 
 <script src="js/lang.js"></script>
-<script src="js/bible-engine.js"></script>
+
 
 </body>
 </html>

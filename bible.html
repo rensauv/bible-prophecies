@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bible – Prophéties bibliques</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bible-page">
+<nav class="top-nav">
+	<div class="nav-left">
+	<a class="site-title" href="Index.html" data-i18n="nav.siteTitle">Prophéties bibliques</a>
+	</div>
+
+<button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-navigation">☰</button>
+<div class="nav-center" id="site-navigation">
+    <a href="bible.html" aria-current="page" data-i18n="nav.bible">Bible</a>
+    <a href="livre.html" data-i18n="nav.livres">Livres</a>
+    <a href="video.html" data-i18n="nav.videos">Vidéos</a>
+    <a href="lexique.html" data-i18n="nav.lexique">Lexique</a>
+    <a href="ligne-du-temps.html" data-i18n="nav.ligneDuTemps">Ligne du temps</a>
+</div>
+
+<div class="nav-right">
+    <div class="lang-dropdown">
+        <button id="currentLangBtn">Français ▾</button>
+        <ul id="langMenu" class="lang-menu">
+            <!-- les options seront générées par JS -->
+        </ul>
+    </div>
+</div>
+
+</nav>
+<main class="bible-reader">
+    <iframe src="bible-app/hosting/bible-app/index.html" title="Lecteur de Bible" allow="web-share"></iframe>
+</main>
+<script src="js/lang.js"></script>
+</body>
+</html>
