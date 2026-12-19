@@ -3,6 +3,7 @@
 let bibleData = [];
 let bibleList = [];
 let bibleLoaded = false;
+let currentBiblePath = "";
 
 // ================= LANGUE =================
 
@@ -30,6 +31,7 @@ fetch("bible-engine/bible_index.txt")
 // ================= CHARGER BIBLE =================
 
 function loadBible(file) {
+  currentBiblePath = file.replace(/^bible-engine\//, "");
 
   fetch(file)
     .then(res => res.text())
@@ -161,7 +163,7 @@ function processBibleTags() {
 
       const url =
         "bible-engine/bibleReader.html" +
-        `?book=${bookId}&chapter=${chapStr}&verse=${verse}`;
+        `?book=${encodeURIComponent(bookId)}&chapter=${chapStr}&verse=${verse}&end=${vEndStr || ""}&edition=${encodeURIComponent(currentBiblePath)}`;
 
       window.open(url, "_blank");
     };

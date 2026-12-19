@@ -1,4 +1,5 @@
 let bibleData = [];
+let currentBiblePath = "";
 let currentLang = localStorage.getItem("siteLang") || navigator.language.slice(0, 2) || "fr"; // Détecter la langue ou utiliser la langue par défaut (fr)
 
 if (!["fr", "en", "es"].includes(currentLang)) currentLang = "fr";
@@ -23,6 +24,7 @@ fetch("bible-engine/bible_index.txt")
 
 // ================= CHARGER UNE BIBLE =================
 function loadBible(bibleFile, lexiqueFile) {
+    currentBiblePath = bibleFile.replace(/^bible-engine\//, "");
     fetch(bibleFile)
         .then(res => res.text())
         .then(text => {
@@ -185,7 +187,7 @@ function processBibleTags() {
                 "bible-engine/bibleReader.html" +
                 `?book=${encodeURIComponent(book.id)}` +
                 `&chapter=${chapterStr}` +
-                `&verse=${verse}`;
+                `&verse=${verse}&end=${verseEndStr || ""}&edition=${encodeURIComponent(currentBiblePath)}`;
 
             window.open(url, "_blank");
         });
