@@ -752,11 +752,34 @@ function validBooks(data) {
     book[1].every(chapter=>Array.isArray(chapter)&&chapter.length>0&&chapter.every(verse=>
       Array.isArray(verse)&&typeof verse[0]==="string"&&typeof verse[1]==="string")));
 }
+function compressedFile(item) {
+  const expected="bible-engine/bibleZip/"+item.id+(item.file.endsWith(".xml")?".xml.gz":".json.gz");
+  return item.compressedFile===expected?expected:null;
+}
+async function decodeBibleResponse(response,file) {
+  if(!response.ok)throw Error("HTTP "+response.status);
+  const xml=/\.xml(?:\.gz)?$/.test(file);
+  if(!file.endsWith(".gz"))return xml?response.text():response.json();
+  const bytes=new Uint8Array(await response.arrayBuffer());
+  let text;
+  if(bytes[0]===31&&bytes[1]===139) {
+    if(typeof DecompressionStream!=="function")throw Error("Gzip unavailable");
+    const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+    text=await new Response(stream).text();
+  } else text=new TextDecoder().decode(bytes);
+  return xml?text:JSON.parse(text);
+}
+async function downloadEdition(item) {
+  const compressed=compressedFile(item);
+  if(compressed) {
+    try {return await loadText(compressed);}
+    catch(error){console.warn("Compressed Bible unavailable",error);}
+  }
+  return loadText(item.file);
+}
 async function loadText(file) {
-  const url=file.endsWith(".xml")?"../"+file:"../bible-app/hosting/bible-app/"+file;
-  const response=await fetch(url);
-  if(!response.ok) throw Error("HTTP "+response.status);
-  return file.endsWith(".xml")?response.text():response.json();
+  const url=file.startsWith("bible-engine/")?"../"+file:"../bible-app/hosting/bible-app/"+file;
+  return decodeBibleResponse(await fetch(url),file);
 }
 function refreshLabels() {
   document.documentElement.lang=locale;
@@ -831,7 +854,7 @@ async function openWebEdition(item,ref=null,linked=false) {
   editionSelect.value=item.id;
   setView("loading",tr("Chargement…"));
   try {
-    const raw=await loadText(item.file);
+    const raw=await downloadEdition(item);
     const data=item.file.endsWith(".xml")?parseOsis(raw,item):raw.map((book,index)=>[book[0],book[1],book[2],canonicalIds[index]]);
     if(!validBooks(data)) throw Error("Invalid Bible");
     if(sequence!==loadSequence)return;

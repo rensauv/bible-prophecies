@@ -14,12 +14,13 @@ const currentLang =
 
 // ================= CHARGEMENT INDEX =================
 
-fetch("bible-engine/bible_index.txt")
+fetch("bible-engine/bible_index_public.txt")
   .then(res => res.text())
   .then(text => {
     parseBibleIndex(text);
 
     let index = bibleList.findIndex(b => b.lang === currentLang);
+    if (index === -1) index = bibleList.findIndex(b => b.lang === "fr");
     if (index === -1) index = 0;
 
     const file = "bible-engine/" + bibleList[index].file.replace(/\\/g, "/");

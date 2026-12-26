@@ -1,0 +1,53 @@
+bible/ar/arasvd.xml;ar;Smith Van Dyke Arabic Bible;oui
+bible/cs/czbkr.xml;cs;Bible Kralicka;oui
+bible/da/dan.xml;da;Danish Version;oui
+bible/de/luth1912.xml;de;Luther 1912;oui
+bible/de/elb1871.xml;de;Elberfelder 1871;oui
+bible/de/elb1905.xml;de;Elberfelder 1905;oui
+bible/de/vaness.xml;de;Leander van Ess, rev.2;oui
+bible/de/luth1545.xml;de;Luther 1545;oui
+bible/de/tb.xml;de;Textbibel (NT);oui
+bible/de/gerben.xml;de;Bengel NT;oui
+bible/de/rei10ev.xml;de;Reinhardt 1910 Evangelien;oui
+bible/de/textbibelat.xml;de;Textbibel (AT);oui
+bible/en/web.xml;en;World English Bible;oui
+bible/en/asv.xml;en;American Standard Version;oui
+bible/en/bible.akjv.xml;en;American King James Version;oui
+bible/en/darby.xml;en;Darby Bible;oui
+bible/en/dour.xml;en;Douay Rheims;oui
+bible/en/gb.xml;en;Geneva Bible;oui
+bible/en/nheb.xml;en;New Heart English Bible;oui
+bible/en/rwebster.xml;en;Revised 1833 Webster Version;oui
+bible/en/wbs.xml;en;Webster;oui
+bible/en/ylt.xml;en;YLT;oui
+bible/en/diaglot.xml;en;Diaglot NT - 1865;oui
+bible/en/leeser.xml;en;Leeser Old Testament;oui
+bible/en/lont.xml;en;Living Oracles NT;oui
+bible/en/mont.xml;en;Montgomery New Testament;oui
+bible/en/rylt.xml;en;Revised Young's Literal Translation NT;oui
+bible/en/tce.xml;en;The Common Edition: New Testament;oui
+bible/en/etheridge.xml;en;The Peschito Syriac New Testament;oui
+bible/en/wmth.xml;en;Weymouth NT;oui
+bible/es/sparv.xml;es;Reina-Valera 1909;oui
+bible/eu/basq1571.xml;eu;Basque(Navarro-Labourdin)NT;oui
+bible/fr/fren.xml;fr;Louis Segond 1910;oui
+bible/fr/bm1844.xml;fr;Bible Martin 1844;oui
+bible/fr/frepgr.xml;fr;Bible Perret-Gentil et Rilliet;oui
+bible/fr/vigouroux.xml;fr;Bible Vigouroux 1902;oui
+bible/fr/frdarb.xml;fr;French Darby;oui
+bible/fr/cramp23.xml;fr;La Bible Augustin Crampon 1923;oui
+bible/fr/bgnt1669.xml;fr;Bible de Genève de 1669;oui
+bible/fr/bzkh.xml;fr;La Bible de Zadoc Khan;oui
+bible/gd/gla2.xml;gv;Gaelic Scripture (Manx Gaelic);oui
+bible/he/alep.xml;he;Aleppo Codex;oui
+bible/he/wcl.xml;he;Westminster Leningrad Codex;oui
+bible/it/itadio.xml;it;1649 Italian Giovanni Diodati Bibbia;oui
+bible/la/clvul.xml;la;Clementine Vulgate;oui
+bible/la/vulgata.xml;la;Biblia Sacra Vulgata;oui
+bible/no/norsmb.xml;nn;Studentmållagsbibelen frå 1921;oui
+bible/no/nor.xml;no;Norwegian Version;oui
+bible/ru/russub.xml;ru;Russian Version;oui
+bible/sv/svd.xml;sv;Swedish 1917 Version;oui
+bible/tl/tlgangbiblia.xml;tl;Ang Dating Biblia;oui
+bible/vi/vie.xml;vi;Vietnamese Version;oui
+bible/zh/chi.xml;zh;Chinese Union Version;oui

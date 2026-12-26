@@ -1,0 +1,144 @@
+﻿Traduction,Source locale,État,Motif ou déclaration de droits,Fichier compressé,Octets compressés
+Smith Van Dyke Arabic Bible,bible/ar/arasvd.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/ar-arasvd.xml.gz,1246736
+Bible Kralicka,bible/cs/czbkr.xml,Édition historique présélectionnée – vérifier source exacte,Édition historique identifiée par les métadonnées,bible-engine/bibleZip/cs-czbkr.xml.gz,1503838
+Danish Version,bible/da/dan.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/da-dan.xml.gz,1351095
+Bengel NT,bible/de/gerben.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/de-gerben.xml.gz,379258
+Elberfelder 1871,bible/de/elb1871.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/de-elb1871.xml.gz,1644989
+Elberfelder 1905,bible/de/elb1905.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/de-elb1905.xml.gz,1614182
+"Leander van Ess, rev.2",bible/de/vaness.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/de-vaness.xml.gz,1600999
+Luther 1545,bible/de/luth1545.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/de-luth1545.xml.gz,1452627
+Luther 1912,bible/de/luth1912.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/de-luth1912.xml.gz,1457716
+Reinhardt 1910 Evangelien,bible/de/rei10ev.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/de-rei10ev.xml.gz,193222
+Textbibel (AT),bible/de/textbibelat.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/de-textbibelat.xml.gz,1239758
+Textbibel (NT),bible/de/tb.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/de-tb.xml.gz,1612194
+American King James Version,bible/en/bible.akjv.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,"I am hereby putting the American King James version of the Bible into the public domain on November 8, 1999.
+
+Michael Peter (Stone) Engelbrite",bible-engine/bibleZip/en-bible-akjv.xml.gz,1360982
+American Standard Version,bible/en/asv.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,We believe that this Bible is found in the Public Domain,bible-engine/bibleZip/en-asv.xml.gz,1393887
+Darby Bible,bible/en/darby.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/en-darby.xml.gz,1389032
+Diaglot NT - 1865,bible/en/diaglot.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/en-diaglot.xml.gz,349751
+Douay Rheims,bible/en/dour.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,We believe that this Bible is found in the Public Domain,bible-engine/bibleZip/en-dour.xml.gz,1594364
+Geneva Bible,bible/en/gb.xml,Édition historique présélectionnée – vérifier source exacte,Édition historique identifiée par les métadonnées,bible-engine/bibleZip/en-gb.xml.gz,2534377
+Leeser Old Testament,bible/en/leeser.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/en-leeser.xml.gz,1107505
+Living Oracles NT,bible/en/lont.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/en-lont.xml.gz,350951
+Montgomery New Testament,bible/en/mont.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/en-mont.xml.gz,368805
+New Heart English Bible,bible/en/nheb.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/en-nheb.xml.gz,1369090
+Revised 1833 Webster Version,bible/en/rwebster.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,This English text is in the Public Domain,bible-engine/bibleZip/en-rwebster.xml.gz,1478266
+Revised Young's Literal Translation NT,bible/en/rylt.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/en-rylt.xml.gz,346871
+The Common Edition: New Testament,bible/en/tce.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/en-tce.xml.gz,344984
+The Peschito Syriac New Testament,bible/en/etheridge.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/en-etheridge.xml.gz,349913
+Webster,bible/en/wbs.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,We believe that this Bible is found in the Public Domain,bible-engine/bibleZip/en-wbs.xml.gz,1379014
+Weymouth NT,bible/en/wmth.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,PD,bible-engine/bibleZip/en-wmth.xml.gz,402345
+World English Bible,bible/en/web.xml,Domaine public documenté (source officielle),,bible-engine/bibleZip/en-web.json.gz,1269673
+YLT,bible/en/ylt.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,PD,bible-engine/bibleZip/en-ylt.xml.gz,1441339
+Reina-Valera 1909,bible/es/sparv.xml,Domaine public documenté (source officielle),,bible-engine/bibleZip/es-rv1909.json.gz,1301712
+Basque(Navarro-Labourdin)NT,bible/eu/basq1571.xml,Édition historique présélectionnée – vérifier source exacte,Édition historique identifiée par les métadonnées,bible-engine/bibleZip/eu-basq1571.xml.gz,366146
+Bible de Genève de 1669,bible/fr/bgnt1669.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/fr-bgnt1669.xml.gz,372902
+Bible Martin 1844,bible/fr/bm1844.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/fr-bm1844.xml.gz,1534257
+Bible Perret-Gentil et Rilliet,bible/fr/frepgr.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/fr-frepgr.xml.gz,1540925
+Bible Vigouroux 1902,bible/fr/vigouroux.xml,Édition historique présélectionnée – vérifier source exacte,Édition historique identifiée par les métadonnées,bible-engine/bibleZip/fr-vigouroux.xml.gz,1897404
+French Darby,bible/fr/frdarb.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,We believe that all of these Bibles are found in the Public Domain,bible-engine/bibleZip/fr-frdarb.xml.gz,1466705
+La Bible Augustin Crampon 1923,bible/fr/cramp23.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/fr-cramp23.xml.gz,1519615
+La Bible de Zadoc Khan,bible/fr/bzkh.xml,Édition historique présélectionnée – vérifier source exacte,Édition historique identifiée par les métadonnées,bible-engine/bibleZip/fr-bzkh.xml.gz,1224151
+Louis Segond 1910,bible/fr/fren.xml,Domaine public documenté (source officielle),,bible-engine/bibleZip/fr-lsg1910.json.gz,1367962
+Gaelic Scripture (Manx Gaelic),bible/gd/gla2.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/gv-gla2.xml.gz,151930
+Aleppo Codex,bible/he/alep.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/he-alep.xml.gz,853458
+Westminster Leningrad Codex,bible/he/wcl.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/he-wcl.xml.gz,1114652
+1649 Italian Giovanni Diodati Bibbia,bible/it/itadio.xml,Édition historique présélectionnée – vérifier source exacte,Édition historique identifiée par les métadonnées,bible-engine/bibleZip/it-itadio.xml.gz,1496700
+Biblia Sacra Vulgata,bible/la/vulgata.xml,Édition historique présélectionnée – vérifier source exacte,Édition historique identifiée par les métadonnées,bible-engine/bibleZip/la-vulgata.xml.gz,1441428
+Clementine Vulgate,bible/la/clvul.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,"The text is released into the public domain, and you can use it as you wish with no legal obligations.",bible-engine/bibleZip/la-clvul.xml.gz,1582979
+Studentmållagsbibelen frå 1921,bible/no/norsmb.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/nn-norsmb.xml.gz,1417395
+Norwegian Version,bible/no/nor.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/no-nor.xml.gz,1363539
+Russian Version,bible/ru/russub.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/ru-russub.xml.gz,1619038
+Swedish 1917 Version,bible/sv/svd.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/sv-svd.xml.gz,1523761
+Ang Dating Biblia,bible/tl/tlgangbiblia.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,This Bible is now Public Domain.,bible-engine/bibleZip/tl-tlgangbiblia.xml.gz,1433909
+Vietnamese Version,bible/vi/vie.xml,Édition historique présélectionnée – vérifier source exacte,empty,bible-engine/bibleZip/vi-vie.xml.gz,1507971
+Chinese Union Version,bible/zh/chi.xml,Domaine public déclaré par les métadonnées – vérifier source exacte,Public Domain,bible-engine/bibleZip/zh-chi.xml.gz,1370846
+1933/1953 Afrikaans Bybel,bible/af/afr3353.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Veren's Contemporary Bible,bible/bg/bulveren.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Tsarigrad Edition,bible/bg/bulcarigradnt.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Chamorro: Y Santa Biblia (1908),bible/ch/chamorro.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Ekumenicky Cesky Preklad,bible/cs/czecep.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Zürcher Bibel 1931,bible/de/zürcher.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Albrecht Bibel 1926,bible/de/albrecht1926.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Alemannische Bibel NT,bible/de/almnt.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Abraham Meister NT,bible/de/amnt.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Elberfelder 1871 NT Original,bible/de/elb1871nt.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+FreeBible2004,bible/de/fb2004.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Neue Evangelistische Übersetzung,bible/de/gerneue.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Johannes Greber 1936 NT,bible/de/greb.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Interlinearübersetzung,bible/de/ilgrde.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Konkordantes NT,bible/de/knt.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Luther 1545 (Letzte Hand),bible/de/lut.1545.lh.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Luther 1912 - mit Apokryphen,bible/de/luth1912ap.xml,À vérifier (non retenue),Structure: Numéro de verset dupliqué,,
+Menge-Bibel,bible/de/meng39.xml,À vérifier (non retenue),Structure: Numéro de verset dupliqué,,
+Pattloch Bibel,bible/de/pat80.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+Schlachter 1951,bible/de/sch1951.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Tafelbibel,bible/de/taf.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Volxbibel 3.0,bible/de/vlx3.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+A Conservative Version,bible/en/acv.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Bible in Basic English,bible/en/bbe.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+The Lexham English Bible,bible/en/bible.en.leb.2010.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+The Book of Mormon,bible/en/bom.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+English Majority Text Version,bible/en/emtv.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+ISV NT,bible/en/isv.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Jewish Publication Society AT,bible/en/jps.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+English Jubilee 2000 Bible,bible/en/jubl2000.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+King James 2000,bible/en/kj2000.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+King James Version,bible/en/kjv.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+The Lexham English Bible,bible/en/leb.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Modern KJV 1963,bible/en/mkjv1962.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+New Simplified Bible,bible/en/nsb.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+The Riverside New Testament,bible/en/rnt.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Rotherham Version,bible/en/roth.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Revised Standard Version,bible/en/rsv.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Willam Tyndale Bible,bible/en/tyndale.xml,À vérifier (non retenue),Structure: Numéro de verset dupliqué,,
+Updated King James Version,bible/en/ukjv.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+Updated Bible Version,bible/en/updv.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Wesley's NT,bible/en/wesley.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+John Wycliffe Bible,bible/en/wycliffe.xml,À vérifier (non retenue),Structure: Numéro de verset dupliqué,,
+VW-Edition 2006,bible/en/xxx.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Reina Valera 1989,bible/es/rva.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Las Sagradas Escrituras,bible/es/sev.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Finish Version,bible/fi/fin.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Bible Pirot-Clamer,bible/fr/bdc.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Bible des Peuples,bible/fr/bdp.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Ostervald 1877,bible/fr/bo1877.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+La Bible de Jérusalem,bible/fr/dejer.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+La Bible Fillion de Louis Claude Fillion,bible/fr/fill.xml,À vérifier (non retenue),Structure: Numéro de verset dupliqué,,
+French Bible Bovet Bonnet (1900),bible/fr/frebbb.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+French Darby 2006,bible/fr/jnd.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+King James Française,bible/fr/kjf.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+La Bible Machaira,bible/fr/mach2012.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+La Bible J.F. Ostervald 1996,bible/fr/ostv1996.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+La Bible de Saci 1759,bible/fr/sacc.xml,À vérifier (non retenue),Structure: Numéro de verset dupliqué,,
+Open Scriptures Morphological Hebrew Bible,bible/he/osmhb.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+Biblia hebraica,bible/he/bhs.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Modern Hebrew Bible,bible/he/hebm.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+Croatian Bible Version,bible/hr/croat.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Haitian Creole Version,bible/ht/hat.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Hungarian Version,bible/hu/hun.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Magyar Újfordítású,bible/hu/hunuj.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+La Bibbia CEI 74,bible/it/cei74.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+Riveduta 1990,bible/it/irv_1990.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Italian Version,bible/it/italian1.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+La Nuova Diodati 1991,bible/it/lnd_1991.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Korean Version,bible/ko/kor.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Nova Vulgata,bible/la/nvla.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Lativian Version,bible/lv/latv.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+Maori Version,bible/mi/mao.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+Polska Biblia,bible/pl/poland.xml,À vérifier (non retenue),Structure: Livre absent ou dupliqué,,
+Portuguese Corrigida Fiel (1753/1995),bible/pt/acf.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Portuguese Version,bible/pt/port.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+Rumanian Version,bible/ro/ru.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+Russian Synodal Translation,bible/ru/rst.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Russian New Testament Strongs,bible/ru/rusvzh.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Ukrainian Version,bible/ru/ukrub.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+Albanian Version,bible/sq/alb1.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+Svenska Folkbibeln (1998),bible/sv/swefolk1998.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Swahili NT,bible/sw/swa.xml,À vérifier (non retenue),Édition ou droits territoriaux à confirmer,,
+KJV-Thai,bible/th/kjvthai.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+Turkish,bible/tr/bb31.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+New Vietnamese Bible (2002),bible/vi/vietnvb.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,
+CHINESE UNION VERSION Simplified,bible/zh/chius.xml,À vérifier (non retenue),Droits insuffisamment établis dans les métadonnées,,
+New Chinese Version Simplified,bible/zh/cvs.xml,Non retenue pour téléchargement,Catalogue d'origine : non,,

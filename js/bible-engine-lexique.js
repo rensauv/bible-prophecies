@@ -5,13 +5,14 @@ let currentLang = localStorage.getItem("siteLang") || navigator.language.slice(0
 if (!["fr", "en", "es"].includes(currentLang)) currentLang = "fr";
 
 // ================= CHARGEMENT DE L'INDEX DES BIBLES =================
-fetch("bible-engine/bible_index.txt")
+fetch("bible-engine/bible_index_public.txt")
     .then(res => res.text())
     .then(text => {
         parseBibleIndex(text); // Analyse l'index des Bibles
 
         // Chercher le fichier de Bible correspondant à la langue
         let bibleIndex = bibleList.findIndex(b => b.lang === currentLang);
+        if (bibleIndex === -1) bibleIndex = bibleList.findIndex(b => b.lang === "fr");
         if (bibleIndex === -1) bibleIndex = 0; // fallback si pas trouvé (utiliser la première Bible)
 
         // Sélectionner le bon fichier de la Bible
