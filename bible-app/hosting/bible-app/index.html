@@ -251,7 +251,7 @@ function read(position, focus = false) {
     .replace(/Lamentations$/i,"Lam.");
   rows = verses.map(([number,text],index) => {
     const row = element("p",null,"verse");
-    row.dir=["ar","he"].includes(active.language)?"rtl":"auto";
+    row.dir=["ar","he","ur","fa"].includes(active.language)?"rtl":"auto";
     const button = element("button",number);
     button.setAttribute("aria-label",tr("Reprendre au verset ") + number);
     button.onclick = () => goToVerse([book,chapter,index],true);
@@ -687,7 +687,7 @@ function showAbout() {
   const links=element("div",null,"about-links");
   links.append(externalLink("144000.ca","https://144000.ca/"),externalLink("Google Play",playStoreUrl));
   content.append(links,element("h2",tr("Source du texte")));
-  content.append(externalLink(active.name+" · "+tr("Texte du domaine public"),active.source));
+  content.append(externalLink(active.id.startsWith("ai-")?active.name:active.name+" · "+tr("Texte du domaine public"),active.source));
 }
 get("search-page").onclick = () => showSearch().focus();
 get("passages").onclick = () => showPassages();
@@ -766,7 +766,7 @@ async function storage(mode,operation) {
   });
 }
 function validCatalog(item) {
-  return item && /^[a-z0-9-]{1,64}$/.test(item.id) && (item.file === item.id+".json" || /^bible-engine\/bible\/[a-z]{2,3}\/[A-Za-z0-9._-]+\.xml$/.test(item.file)) &&
+  return item && /^[a-z0-9-]{1,64}$/.test(item.id) && (item.file === item.id+".json" || /^bible-engine\/bible\/[a-z]{2,3}\/[A-Za-z0-9._-]+\.xml$/.test(item.file) || (item.id==="ai-"+item.language && item.file==="bible-engine/bibleAI/"+item.language+"/"+item.language+".xml")) &&
     /^[a-z]{2,3}$/.test(item.language) && typeof item.name === "string" &&
     Number.isSafeInteger(item.bytes) && item.bytes>0 && item.bytes<25000000 &&
     typeof item.source==="string" && item.source.startsWith("https://");
@@ -903,7 +903,7 @@ const preferredEditions = {
   la:["la-clvul","la-vulgata"]
 };
 function languageLabel(code) {
-  return bibleLanguageNames[code] || languages[code] || code;
+  return bibleLanguageNames[code] || languages[code] || catalog.find(item=>item.language===code)?.languageName || code;
 }
 function editionRank(item) {
   const index=(preferredEditions[item.language] || []).indexOf(item.id);

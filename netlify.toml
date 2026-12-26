@@ -1,0 +1,3 @@
+[build]
+command = "python3 bible-engine/update-ai-catalogue.py"
+publish = "."
