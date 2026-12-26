@@ -52,3 +52,5 @@ bible/tl/tlgangbiblia.xml;tl;Ang Dating Biblia;oui
 bible/vi/vie.xml;vi;Vietnamese Version;oui
 bible/zh/chi.xml;zh;Chinese Union Version;oui
 bibleAI/fr/fr.xml;fr;Bible française — traduction IA (essai);oui
+bibleAI/pt/pt.xml;pt;Bíblia em português — tradução por IA;oui
+bibleAI/hi/hi.xml;hi;हिन्दी बाइबिल — AI अनुवाद;oui
