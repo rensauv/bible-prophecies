@@ -54,3 +54,6 @@ bible/zh/chi.xml;zh;Chinese Union Version;oui
 bibleAI/fr/fr.xml;fr;Bible française — traduction IA (essai);oui
 bibleAI/pt/pt.xml;pt;Bíblia em português — tradução por IA;oui
 bibleAI/hi/hi.xml;hi;हिन्दी बाइबिल — AI अनुवाद;oui
+bibleAI/id/id.xml;id;Alkitab Bahasa Indonesia — terjemahan AI;oui
+bibleAI/ko/ko.xml;ko;한국어 성경 — AI 번역;oui
+bibleAI/ja/ja.xml;ja;日本語聖書 — AI 翻訳;oui
