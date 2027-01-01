@@ -95,6 +95,7 @@ nav{grid-template-columns:repeat(5,minmax(0,48px));max-width:none}
 </div></header>
 <main id="viewport" aria-label="Contenu biblique"><div id="content"></div></main>
 
+<script src="/js/statistics.js"></script>
 <script>
 "use strict";
 const get = id => document.getElementById(id);
@@ -858,6 +859,7 @@ async function openWebEdition(item,ref=null,linked=false) {
     const data=item.file.endsWith(".xml")?parseOsis(raw,item):raw.map((book,index)=>[book[0],book[1],book[2],canonicalIds[index]]);
     if(!validBooks(data)) throw Error("Invalid Bible");
     if(sequence!==loadSequence)return;
+    window.BibleStatistics?.download(item.id);
     active=item;
     books=data;
     searchIndex=undefined;

@@ -98,6 +98,7 @@ main{flex:1}
 </div></header>
 <main id="viewport" aria-label="Contenu biblique"><div id="content"></div></main>
 
+<script src="/js/statistics.js"></script>
 <script>
 "use strict";
 const get = id => document.getElementById(id);
@@ -1009,6 +1010,7 @@ async function choose(item) {
       if(!validBooks(data)) throw Error("Invalid Bible");
       entry={item,data};
       await storage("readwrite",table=>table.put(entry,item.id));
+      window.BibleStatistics?.download(item.id);
     }
     installed.set(item.id,entry.item);
     openEdition(entry);
